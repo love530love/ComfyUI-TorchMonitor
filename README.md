@@ -21,7 +21,7 @@ git clone https://github.com/YourName/ComfyUI-TorchMonitor.git
 
 Requirements
 - `psutil` (auto-installed by ComfyUI)
-- `nvidia-smi` in PATH (for GPU data)
+- NVIDIA driver `nvml.dll` (loaded through ctypes; no `nvidia-smi` subprocess, so no console window flashes and no decimal-field parsing errors)
 
 Uninstall
 Delete the folder and restart ComfyUI.
